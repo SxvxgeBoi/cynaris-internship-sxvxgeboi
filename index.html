@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<!-- lang tells screen readers which language to use for pronunciation -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- viewport makes the page scale correctly on phones -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- title and description are what search engines show in results -->
+  <title>My Internship Journal | Cynaris Full Stack Internship</title>
+  <meta name="description" content="A learning journal documenting my Full Stack Development internship at Cynaris, starting with HTML5 structure and semantics.">
+  <style>
+    body { font-family: system-ui, sans-serif; line-height: 1.6; margin: 0; color: #1a1a1a; }
+    header, main, footer { max-width: 60rem; margin: 0 auto; padding: 1rem; }
+    nav ul { display: flex; gap: 1.5rem; list-style: none; padding: 0; }
+    main { display: grid; grid-template-columns: 2fr 1fr; gap: 2rem; }
+    a { color: #0b5cad; }
+    a:focus-visible { outline: 3px solid #0b5cad; outline-offset: 2px; }
+    /* Skip link: hidden until a keyboard user tabs to it */
+    .skip-link { position: absolute; left: -999px; }
+    .skip-link:focus { left: 1rem; top: 1rem; background: #fff; padding: 0.5rem; }
+    @media (max-width: 40rem) { main { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <!-- Lets keyboard and screen reader users jump straight past the navigation -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header>
+    <h1>My Internship Journal</h1>
+    <p>Full Stack Development at Cynaris, Week 1</p>
+    <!-- aria-label names this nav so screen readers can tell it apart from other navs -->
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#day-1" aria-current="page">Day 1</a></li>
+        <li><a href="#tools">Tools</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Only one main per page: it holds the unique content -->
+  <main id="main-content">
+    <!-- article = self-contained content that makes sense on its own -->
+    <article id="day-1" aria-labelledby="day-1-title">
+      <h2 id="day-1-title">Day 1: HTML5 Structure and Semantics</h2>
+      <p>Semantic elements describe the role of content, which helps screen readers, search engines and other developers.</p>
+
+      <!-- section = a themed group of content inside the article, with its own heading -->
+      <section aria-labelledby="learned-title">
+        <h3 id="learned-title">What I learned</h3>
+        <p>A &lt;div&gt; says nothing about its content, while &lt;nav&gt;, &lt;main&gt; and &lt;footer&gt; do.</p>
+      </section>
+
+      <section aria-labelledby="next-title">
+        <h3 id="next-title">What I will build next</h3>
+        <p>Replace this text with your own plan for Day 2.</p>
+      </section>
+    </article>
+
+    <!-- aside = related but secondary content, such as links or tips -->
+    <aside id="tools" aria-labelledby="tools-title">
+      <h2 id="tools-title">My tools</h2>
+      <ul>
+        <li>Git and GitHub</li>
+        <li>VS Code</li>
+        <li>Node.js and npm</li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer id="about">
+    <p>Built by Damian John Simon as part of the Cynaris internship.</p>
+    <p><a href="mailto:internship@cynarissolutions.com">Contact the internship team</a></p>
+  </footer>
+</body>
+</html>
