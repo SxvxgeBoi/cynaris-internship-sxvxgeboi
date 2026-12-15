@@ -52,3 +52,40 @@ I also identified improvements worth considering, particularly keyboard navigati
 **What I learned**
 
 I learned that accessibility is not just about replacing `<div>` elements with semantic tags. It is about choosing appropriate HTML elements, providing meaningful labels and ensuring that users can navigate and understand the webpage regardless of how they access it.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Week 1, Day 2: CSS Flexbox and Grid
+
+**Date:** 15 December 2026
+
+### What I worked on
+
+Built a responsive webpage featuring:
+- A Flexbox navigation bar.
+- A 3-column CSS Grid card layout.
+- Responsive columns that adjust from 3 to 2 to 1 based on screen size.
+- Hover effects and smooth CSS transitions.
+- A combined page layout.
+
+### What I changed
+- Replaced the sidebar text with my own notes.
+- Added dark mode as a stretch goal using CSS variables.
+- Customized the layout and styling to make the page more personal and visually appealing.
+- Tested the layout at desktop, tablet and mobile widths and took screenshots.
+
+### CIA
+
+**What I asked**
+Explain when to use CSS Grid vs Flexbox with real product examples.
+
+**What it suggested**
+CIA explained that Flexbox is one-dimensional (a row or a column) and suits components like navbars and tab rows, while Grid is two-dimensional and suits overall page layouts. It gave a tab navigation example for Flexbox and a header, sidebar and footer example for Grid, with a sample grid-template-columns rule. Its answer stopped partway through the third example, a card component, so I asked for further clarification.
+
+**What I did with it**
+I compared the advice with my layout.html and styles.css. My navigation bar uses Flexbox, and my page layout and 3-column card grid use Grid, which matches the advice, so I kept my layout. My sidebar uses 3fr 1fr instead of a fixed 250px, so it scales with the screen.
+
+**What I learned**
+- **Flexbox vs Grid:** Flexbox is best for arranging elements in one direction, either in a row or a column, while Grid is better for creating layouts with rows and columns together.
+- **justify-content vs align-items:** justify-content controls alignment along the main axis, while align-items controls alignment along the cross axis.
+- **The fr unit:** The fr unit represents a fraction of the available space in a Grid container. It helps divide space between columns or rows without manually setting fixed widths.
