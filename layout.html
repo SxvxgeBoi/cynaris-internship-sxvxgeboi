@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS Layout Practice | Cynaris Full Stack Internship</title>
+  <meta name="description" content="Week 1 Day 2 practice page using Flexbox for the navigation bar and CSS Grid for the card layout.">
+  <!-- All styling lives in styles.css, with no inline styles, as the internship standards require -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <div class="container">
+        <nav class="nav" aria-label="Main navigation">
+          <a class="nav__logo" href="index.html">Internship Journal</a>
+          <ul class="nav__links">
+            <li><a href="index.html">Day 1</a></li>
+            <li><a href="layout.html" aria-current="page">Day 2</a></li>
+            <li><a href="#about">About</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="container content">
+      <section aria-labelledby="cards-title">
+        <h1 id="cards-title">Day 2: CSS Layout</h1>
+        <ul class="cards">
+          <li class="card">
+            <h2>Flexbox</h2>
+            <p>Lays items out in one direction. I used it for the navigation bar.</p>
+          </li>
+          <li class="card">
+            <h2>CSS Grid</h2>
+            <p>Lays items out in rows and columns. I used it for the cards and the page layout.</p>
+          </li>
+          <li class="card">
+            <h2>Transitions</h2>
+            <p>Animate a change smoothly. Hover over a card to see it lift.</p>
+          </li>
+          <li class="card">
+            <h2>Responsive design</h2>
+            <p>Media queries change the layout at different screen widths.</p>
+          </li>
+          <li class="card">
+            <h2>Accessibility</h2>
+            <p>Focus styles and reduced-motion support keep the page usable for everyone.</p>
+          </li>
+          <li class="card">
+            <h2>Combining both</h2>
+            <p>Grid arranges the page, and Flexbox arranges the pieces inside it.</p>
+          </li>
+        </ul>
+      </section>
+
+      <aside class="sidebar" aria-labelledby="notes-title">
+        <h2 id="notes-title">Notes</h2>
+        <p>Flexbox: One-dimensional, Alignment, Direction, Spacing & Responsiveness | Grid: Two-dimensional, Rows, Columns, Gaps & Layout</p>
+      </aside>
+    </main>
+
+    <footer id="about" class="site-footer">
+      <div class="container">
+        <p>Built by Damian John Simon as part of the Cynaris internship.</p>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
