@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JavaScript ES6+ Practice | Cynaris Full Stack Internship</title>
+  <meta name="description" content="Week 1 Day 3 practice page: an interactive topic filter built with modern JavaScript.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="day3.css">
+  <!-- defer runs the script after the HTML is parsed, so the elements exist when it looks for them -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <div class="container">
+        <nav class="nav" aria-label="Main navigation">
+          <a class="nav__logo" href="index.html">Internship Journal</a>
+          <ul class="nav__links">
+            <li><a href="index.html">Day 1</a></li>
+            <li><a href="layout.html">Day 2</a></li>
+            <li><a href="day3.html" aria-current="page">Day 3</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="container">
+      <section aria-labelledby="filter-title">
+        <h1 id="filter-title">Day 3: Topic Filter</h1>
+        <div class="controls">
+          <label for="search">Search topics</label>
+          <input id="search" type="search" placeholder="Type to filter">
+          <div id="filters" role="group" aria-label="Filter by category">
+            <button class="filter-btn" data-category="all" aria-pressed="true">All</button>
+            <button class="filter-btn" data-category="frontend" aria-pressed="false">Frontend</button>
+            <button class="filter-btn" data-category="backend" aria-pressed="false">Backend</button>
+            <button class="filter-btn" data-category="tools" aria-pressed="false">Tools</button>
+          </div>
+        </div>
+        <!-- aria-live announces changes to screen readers when the filter updates -->
+        <p id="summary" class="summary" aria-live="polite"></p>
+        <ul id="results" class="cards"></ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Built by Damian John Simon as part of the Cynaris internship.</p>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
