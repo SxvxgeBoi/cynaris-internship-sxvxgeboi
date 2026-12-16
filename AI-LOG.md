@@ -53,7 +53,7 @@ I also identified improvements worth considering, particularly keyboard navigati
 
 I learned that accessibility is not just about replacing `<div>` elements with semantic tags. It is about choosing appropriate HTML elements, providing meaningful labels and ensuring that users can navigate and understand the webpage regardless of how they access it.
 
----------------------------------------------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Week 1, Day 2: CSS Flexbox and Grid
 
@@ -89,3 +89,54 @@ I compared the advice with my layout.html and styles.css. My navigation bar uses
 - **Flexbox vs Grid:** Flexbox is best for arranging elements in one direction, either in a row or a column, while Grid is better for creating layouts with rows and columns together.
 - **justify-content vs align-items:** justify-content controls alignment along the main axis, while align-items controls alignment along the cross axis.
 - **The fr unit:** The fr unit represents a fraction of the available space in a Grid container. It helps divide space between columns or rows without manually setting fixed widths.
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Week 1, Day 3: JavaScript ES6+
+
+**Date:** 16 December 2026
+
+### Claude
+
+**What I asked**
+
+I used Claude for guidance with the Day 3 tasks, focusing on refactoring ES5 code into ES6+, understanding array methods (`filter`, `map`, and `reduce`), destructuring, and building an interactive component.
+
+**How I used its help**
+
+Claude suggested a topic-filtering page as a practical exercise, providing a reference implementation using arrow functions, template literals, destructuring, array methods, and event delegation. It also provided an ES5 equivalent for comparison.
+
+I used this as a starting point rather than simply adopting the suggested implementation. I adapted the code to my own learning log, replaced the sample topics, adjusted the study hours, and made changes to suit my requirements. I referred to Claude's suggestions while working through the implementation myself.
+
+**What I changed / worked on**
+- Replaced the sample topics with entries from my own learning log.
+- Adjusted the study hours to reflect my actual progress.
+- Adapted the suggested implementation to my requirements.
+- Used reference code to understand and apply ES6+ concepts.
+
+### CIA
+
+CIA was unavailable throughout the day, displaying an "AI temporarily unavailable" message. The issue had already been reported to the internship team.
+
+No activities were completed using CIA today.
+
+**What I learned: JavaScript ES6+ Basics**
+
+As part of the Day 3 learning objectives, I explored the following modern JavaScript concepts:
+
+1. **Arrow Functions:** A shorter syntax for writing functions, using `=>` instead of the traditional `function` keyword.
+
+2. **Template Literals:** Using backticks (`` ` ``) to create strings and embed variables or expressions using `${}`.
+
+3. **Array Methods:**
+   - `filter()` – Creates a new array containing elements that satisfy a condition.
+   - `map()` – Creates a new array by transforming each element.
+   - `reduce()` – Combines array elements into a single accumulated value.
+
+4. **Destructuring:** Extracting values from arrays or properties from objects into individual variables.
+
+5. **Event Delegation:** Handling events through a common parent element instead of attaching separate event listeners to every child element.
+
+6. **ES5 to ES6+ Refactoring:** Understanding how older JavaScript syntax can be rewritten using modern ES6+ features for cleaner and more readable code.
+
+These concepts were explored through the topic-filtering exercise and its practical implementation.
