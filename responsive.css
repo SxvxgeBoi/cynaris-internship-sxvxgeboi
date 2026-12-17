@@ -1,0 +1,114 @@
+/* MOBILE-FIRST: the base styles below are the 320px phone layout.
+   Larger screens are handled by min-width media queries at the end, which only ADD to the base.
+   Sizes use rem, em, % and vw, never px, so the page scales with the user's font settings. */
+
+:root {
+  --color-text: #1a1a1a;
+  --color-bg: #f7f8fa;
+  --color-surface: #ffffff;
+  --color-accent: #0b5cad;
+  --color-border: #d9dde3;
+  --space: 1rem;
+  --radius: 0.5rem;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+/* 100% (not a px value) respects the font size the user chose in their browser */
+html { font-size: 100%; }
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+a { color: var(--color-accent); }
+a:focus-visible { outline: 0.2rem solid var(--color-accent); outline-offset: 0.15rem; }
+
+/* Centered column. The side margins shrink on phones and the width caps on big screens. */
+.container { width: min(100% - 2rem, 75rem); margin-inline: auto; }
+
+.page { display: grid; grid-template-rows: auto 1fr auto; min-height: 100vh; }
+
+/* ---------- Header and nav (mobile: stacked) ---------- */
+.site-header { background: var(--color-surface); border-bottom: thin solid var(--color-border); }
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space);
+  padding-block: var(--space);
+}
+
+.nav__logo { font-weight: 700; font-size: 1.25rem; text-decoration: none; color: var(--color-text); }
+
+.nav__links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; list-style: none; margin: 0; padding: 0; }
+
+/* Generous padding keeps tap targets comfortable on touch screens */
+.nav__links a { display: inline-block; padding: 0.6rem 0.25rem; text-decoration: none; }
+
+/* ---------- Content (mobile: everything in one column) ---------- */
+.hero h1 { font-size: clamp(1.5rem, 6vw, 2.5rem); line-height: 1.2; margin-bottom: 0.5rem; }
+
+/* This label changes text at each breakpoint, so screenshots show which layout is active */
+.breakpoint-label {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius);
+  background: var(--color-accent);
+  color: var(--color-surface);
+  font-weight: 600;
+}
+.breakpoint-label::after { content: "Mobile layout (320px and up)"; }
+
+.content { display: grid; gap: 1.5rem; padding-block: 1.5rem; }
+
+.cards { display: grid; grid-template-columns: 1fr; gap: 1rem; list-style: none; margin: 0; padding: 0; }
+
+.card {
+  background: var(--color-surface);
+  border: thin solid var(--color-border);
+  border-radius: var(--radius);
+  padding: var(--space);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card h3 { margin-top: 0; }
+
+.sidebar {
+  align-self: start;
+  background: var(--color-surface);
+  border: thin solid var(--color-border);
+  border-radius: var(--radius);
+  padding: var(--space);
+}
+
+.site-footer { background: var(--color-surface); border-top: thin solid var(--color-border); padding-block: var(--space); }
+
+/* Only lift cards on devices that can really hover, so touch screens don't get a "stuck" hover */
+@media (hover: hover) {
+  .card:hover { transform: translateY(-0.25rem); box-shadow: 0 0.5rem 1.25rem rgba(0, 0, 0, 0.12); }
+}
+
+/* ---------- Tablet: 768px = 48em ----------
+   Media queries use em because it follows the browser's font size.
+   At the default size, 48em is 768px and 75em is 1200px. */
+@media (min-width: 48em) {
+  .nav { flex-direction: row; justify-content: space-between; align-items: center; }
+  .cards { grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+  .content { padding-block: 2rem; }
+  .breakpoint-label::after { content: "Tablet layout (768px and up)"; }
+}
+
+/* ---------- Desktop: 1200px = 75em ---------- */
+@media (min-width: 75em) {
+  .content { grid-template-columns: 3fr 1fr; gap: 2rem; }
+  .cards { grid-template-columns: repeat(3, 1fr); }
+  .breakpoint-label::after { content: "Desktop layout (1200px and up)"; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
