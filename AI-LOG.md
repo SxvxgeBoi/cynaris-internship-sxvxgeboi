@@ -166,7 +166,14 @@ Guidance on implementing mobile-first responsive design using base styles for mo
 
 ### CIA
 
-CIA was still unavailable on this day. I reported it to the internship team.
+**What I asked**
+What are current best practices for responsive design breakpoints in 2026?
+
+**What it suggested**
+CIA recommended mobile-first CSS with min-width media queries and listed common breakpoints (0, 480, 768, 1024, 1280 and 1440px). It also covered modern techniques: container queries, clamp() for fluid typography and spacing, and prefers-reduced-motion for accessibility. It listed mistakes to avoid, such as small touch targets, hard-coded breakpoints and testing only in simulators.
+
+**What I did with it**
+I compared the advice with my page. My CSS was already mobile-first and used clamp() and prefers-reduced-motion. I kept the breakpoints the task specifies (320, 768 and 1200px) instead of CIA's extra ones. CIA's code examples use px values, but the task asks for relative units, so I used rem, em and %. A few CIA points need care: its table describes Androids as "12–15 screens", which doesn't make sense as a screen size, and the 44px touch-target figure is common accessibility and platform guidance, not a specific Indian standard.
 
 ### What I learned
 
