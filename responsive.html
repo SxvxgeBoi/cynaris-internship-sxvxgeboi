@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Without this tag, phones pretend to be desktop-wide and every media query is ignored -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Responsive Design Practice | Cynaris Full Stack Internship</title>
+  <meta name="description" content="Week 1 Day 4 practice page: a mobile-first responsive layout tested at mobile, tablet and desktop breakpoints.">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <div class="container">
+        <nav class="nav" aria-label="Main navigation">
+          <a class="nav__logo" href="index.html">Internship Journal</a>
+          <ul class="nav__links">
+            <li><a href="index.html">Day 1</a></li>
+            <li><a href="layout.html">Day 2</a></li>
+            <li><a href="day3.html">Day 3</a></li>
+            <li><a href="responsive.html" aria-current="page">Day 4</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="container content">
+      <section aria-labelledby="page-title">
+        <div class="hero">
+          <h1 id="page-title">Day 4: Mobile-First Design</h1>
+          <p class="breakpoint-label" role="status"></p>
+        </div>
+        <ul class="cards">
+          <li class="card">
+            <h2>Mobile first</h2>
+            <p>Write the small-screen styles first, then add features as the screen grows.</p>
+          </li>
+          <li class="card">
+            <h2>Breakpoints</h2>
+            <p>Layout changes at 768px (tablet) and 1200px (desktop).</p>
+          </li>
+          <li class="card">
+            <h2>Relative units</h2>
+            <p>rem, em and % scale with the user, while px stays fixed.</p>
+          </li>
+          <li class="card">
+            <h2>Viewport tag</h2>
+            <p>Tells phones to use their real width so media queries work.</p>
+          </li>
+          <li class="card">
+            <h2>Touch targets</h2>
+            <p>Links and buttons are padded so they are easy to tap.</p>
+          </li>
+          <li class="card">
+            <h2>Testing</h2>
+            <p>Check 320px, 768px and 1200px in the browser device toolbar.</p>
+          </li>
+        </ul>
+      </section>
+      <aside class="sidebar" aria-labelledby="notes-title">
+        <h2 id="notes-title">Notes</h2>
+        <p>
+          Responsive Design is an approach to web development that makes
+          websites adapt to different screen sizes and devices.
+        </p>
+        <p>
+          Media Queries in CSS allow us to apply different styles based on
+          screen width, height, or device characteristics.
+        </p>
+        <ul>
+          <li><strong>Mobile First:</strong> Design for smaller screens first, then expand for larger screens.</li>
+          <li><strong>Media Queries:</strong> Use @media to change layouts at specific screen widths.</li>
+          <li><strong>Breakpoints:</strong> Common breakpoints include 768px for tablets and 1200px for desktops.</li>
+          <li><strong>Flexible Units:</strong> Use %, rem, and em to create adaptable layouts.</li>
+          <li><strong>Flexbox & Grid:</strong> Help arrange and reorganize content across different screen sizes.</li>
+          <li><strong>Viewport Meta Tag:</strong> Ensures mobile browsers use the device's actual screen width.</li>
+        </ul>
+        <p>
+          Responsive designs should be tested on mobile, tablet, and desktop
+          screen sizes to ensure a consistent user experience.
+        </p>
+      </aside>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Built by Damian John Simon as part of the Cynaris internship.</p>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
