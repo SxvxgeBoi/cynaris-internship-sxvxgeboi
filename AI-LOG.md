@@ -140,3 +140,36 @@ As part of the Day 3 learning objectives, I explored the following modern JavaSc
 6. **ES5 to ES6+ Refactoring:** Understanding how older JavaScript syntax can be rewritten using modern ES6+ features for cleaner and more readable code.
 
 These concepts were explored through the topic-filtering exercise and its practical implementation.
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Week 1, Day 4: Responsive Design
+
+**Date:** 17 December 2026
+
+### Claude
+
+**What I asked**
+
+Help with the Day 4 task: converting a layout to mobile-first responsive design with breakpoints at 320px, 768px and 1200px, using relative units instead of px.
+
+**What it suggested**
+
+Guidance on implementing mobile-first responsive design using base styles for mobile layouts and `min-width` media queries (48em and 75em) for tablet and desktop layouts. It also explained the use of relative units such as `rem`, `em`, `%` and `vw`, and suggested adding a label that changes at each breakpoint to make testing easier.
+
+**What I changed**
+
+- Created the responsive HTML and CSS page independently without Claude's assistance.
+- Replaced the sidebar text with my own original notes and content.
+- Tested the page at 320px, 768px and 1200px using the browser's device toolbar.
+- Captured screenshots at all three screen widths to verify the responsive layout.
+
+### CIA
+
+CIA was still unavailable on this day. I reported it to the internship team.
+
+### What I learned
+
+- **Mobile-first:** I learned that mobile-first design means starting with the smallest screen layout and progressively adding styles for larger screens using `min-width` media queries.
+- **Why em in media queries:** I learned that `em` is relative to the font size. At the browser's default 16px font size, 48em equals 768px and 75em equals 1200px.
+- **rem vs em vs %:** `rem` is relative to the root element's font size, `em` is relative to the relevant element's font size, and `%` is generally relative to a parent or containing element's corresponding size. These units help create flexible layouts that adapt to different screen sizes.
