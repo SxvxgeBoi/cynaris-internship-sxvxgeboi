@@ -1,1 +1,1 @@
-Favorite editor: Notepad
+Favorite editor: VS Code
