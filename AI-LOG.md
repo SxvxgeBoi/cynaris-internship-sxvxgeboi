@@ -180,3 +180,56 @@ I compared the advice with my page. My CSS was already mobile-first and used cla
 - **Mobile-first:** I learned that mobile-first design means starting with the smallest screen layout and progressively adding styles for larger screens using `min-width` media queries.
 - **Why em in media queries:** I learned that `em` is relative to the font size. At the browser's default 16px font size, 48em equals 768px and 75em equals 1200px.
 - **rem vs em vs %:** `rem` is relative to the root element's font size, `em` is relative to the relevant element's font size, and `%` is generally relative to a parent or containing element's corresponding size. These units help create flexible layouts that adapt to different screen sizes.
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+# Week 1, Day 5: Git Workflow
+
+**Date:** 18 December 2026
+
+### What I worked on
+
+Today, I practised Git workflows, including creating feature branches, squashing commits using interactive rebase, writing a professional pull request description, creating a `.gitignore` file for a Node.js project, and resolving merge conflicts.
+
+I also worked with GitLens to understand how commits can be managed during an interactive rebase.
+
+### What I changed
+
+- Wrote my own explanations and observations in `git-workflow-notes.md`.
+- Created and practised working with feature branches.
+- Used interactive rebase to squash multiple commits into a single commit.
+- Configured a `.gitignore` file to exclude unnecessary Node.js project files.
+- Practised creating and resolving a merge conflict.
+- Prepared a pull request description with a review checklist.
+
+### CIA
+
+**What I asked:**
+
+I asked about Git branching strategies, particularly Git Flow, and how different branches are used in a collaborative development environment.
+
+**What it suggested:**
+
+It explained the five main branch types in Git Flow: `main`, `develop`, `feature/*`, `release/*`, and `hotfix/*`. It also covered the standard Git Flow workflow, when teams should use it, and how GitHub Flow provides a simpler alternative.
+
+**What I learned from it:**
+
+I understood how Git Flow separates development work from production-ready code. I also learned how feature branches are merged into `develop`, how release branches are prepared, and how hotfixes are applied to maintain production stability.
+
+### What I learned
+
+- **Squash:** Squashing combines multiple commits into one, making the project history cleaner and easier to understand.
+- **Why not rebase shared branches:** Rebasing changes commit history. Doing this on a shared branch can cause problems for other contributors who are already working with the existing commits.
+- **What conflict markers mean:** Conflict markers show the sections of code that Git could not automatically merge. They help identify the differences so I can choose what to keep and resolve the conflict manually.
+
+### Additional Concepts for Viva
+
+- **Git Flow:** A branching strategy designed for structured development and planned releases.
+- **GitHub Flow:** A simpler workflow where changes are developed in separate branches and merged into `main` through pull requests.
+- **Hotfix:** An urgent fix for an issue affecting the production version.
+- **Release Branch:** A branch used to prepare and test a version before releasing it.
+- **Feature Branch:** A separate branch created to develop a new feature without affecting the main development branch.
+
+### Day 5 Reflection
+
+Today, I gained a better understanding of how Git is used in collaborative development. I learned that managing commits, maintaining clean project history, understanding branching strategies, and resolving conflicts are important parts of working on real-world projects.
