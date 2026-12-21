@@ -233,3 +233,64 @@ I understood how Git Flow separates development work from production-ready code.
 ### Day 5 Reflection
 
 Today, I gained a better understanding of how Git is used in collaborative development. I learned that managing commits, maintaining clean project history, understanding branching strategies, and resolving conflicts are important parts of working on real-world projects.
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Week 2, Day 1: Advanced CSS Techniques
+
+**Date:** 21 December 2026
+
+### What I worked on
+
+Focused on understanding advanced CSS techniques used in modern front-end development, particularly features that improve maintainability, responsiveness, performance and component reusability.
+
+Explored the following concepts:
+- CSS Custom Properties for reusable design values and theme management.
+- Container Queries for component-based responsive layouts.
+- CSS Nesting and Logical Properties for cleaner and more adaptable stylesheets.
+- Advanced Animations and Transitions for smoother user interactions.
+- Pseudo-elements and advanced selectors for cleaner HTML structures and state-based styling.
+
+### What I changed
+
+- Reviewed modern CSS techniques and their practical applications in front-end development.
+- Compared viewport-based media queries with container-based responsiveness.
+- Explored how CSS variables can be used to maintain consistent design values.
+- Studied animation performance and the use of `transform` and `opacity`.
+- Examined how pseudo-elements and `:has()` can reduce the need for additional HTML elements.
+
+### CIA
+
+**What I asked**
+
+I asked CIA to explain the advanced CSS techniques I should focus on during Week 2 – Day 1 of the Full Stack Development Internship, particularly those used in professional front-end development to improve maintainability, performance and scalability.
+
+**What it suggested**
+
+CIA explained five important advanced CSS techniques:
+
+1. **CSS Custom Properties:** Using reusable variables for colours, spacing and typography to maintain design consistency and simplify theme management. It also explained how JavaScript can dynamically update CSS variables.
+
+2. **Container Queries:** Styling components according to their parent container's dimensions rather than relying only on viewport-based media queries. This allows components to adapt independently to different layouts.
+
+3. **CSS Nesting and Logical Properties:** Using native CSS nesting for cleaner stylesheets and logical properties such as `margin-inline` and `padding-block` to support different writing directions.
+
+4. **Advanced Animations and Transitions:** Using `@keyframes` and transitions to create smoother interactions and visual feedback. CIA also highlighted animating `transform` and `opacity` to avoid unnecessary layout changes and improve animation performance.
+
+5. **Pseudo-elements and Advanced Selectors:** Using `::before`, `::after` and `:has()` to add decorative elements and apply styling based on the state of child elements without adding unnecessary HTML elements.
+
+**What I did with it**
+
+I used CIA's explanation to understand the purpose and practical applications of these five techniques. I reviewed how they contribute to reusable components, responsive layouts, cleaner CSS and better user interactions.
+
+**What I learned**
+
+- **CSS Custom Properties:** Reusable CSS variables help maintain consistent design values and make global theme changes easier.
+- **Container Queries:** Components can respond to their available container space instead of depending entirely on screen width.
+- **CSS Nesting and Logical Properties:** Nesting improves stylesheet organisation, while logical properties make layouts adaptable to different writing directions.
+- **Animations and Transitions:** Smooth transitions improve user experience, and `transform` and `opacity` are preferred for performant animations.
+- **Pseudo-elements and `:has()`:** CSS can create additional visual elements and style parent elements based on their children's state without unnecessarily modifying the HTML structure.
+
+### Day 1 Reflection
+
+Today, I explored several advanced CSS features and understood how modern styling techniques go beyond basic layouts and responsive breakpoints. I gained a better understanding of how CSS can be used to build maintainable, reusable and performance-conscious interfaces.
