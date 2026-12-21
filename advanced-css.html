@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Week 2 Day 1 advanced CSS practice: themes, animations, pseudo-elements and sticky navigation.">
+  <title>Advanced CSS Lab | Cynaris Internship</title>
+  <link rel="stylesheet" href="advanced-css.css">
+  <script src="advanced-css.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true">C</span> Cynaris <span class="brand__muted">/ CSS LAB</span></a>
+      <div class="nav__links">
+        <a href="#themes">Themes</a>
+        <a href="#motion">Motion</a>
+        <a href="#details">Details</a>
+        <a href="#navigation">Navigation</a>
+      </div>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="true">
+        <span class="theme-toggle__icon" aria-hidden="true">☼</span>
+        <span id="theme-label">Light mode</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content" class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="eyebrow"><span class="eyebrow__dot"></span> WEEK 02 <span class="eyebrow__slash">/</span> DAY 01</p>
+      <h1 id="hero-title">A little more <span class="gradient-text">style.</span><br> A lot more control.</h1>
+      <p class="hero__copy">Exploring the details that make interfaces feel alive: reusable design tokens, purposeful motion, decorative layers and navigation that stays right where you need it.</p>
+      <a class="text-link" href="#themes">Explore the components <span aria-hidden="true">↘</span></a>
+      <div class="hero__orb hero__orb--one" aria-hidden="true"></div>
+      <div class="hero__orb hero__orb--two" aria-hidden="true"></div>
+    </section>
+
+    <section class="section" id="themes" aria-labelledby="themes-title">
+      <div class="section-heading">
+        <p class="eyebrow">01 / DESIGN TOKENS</p>
+        <h2 id="themes-title">One switch. Whole new mood.</h2>
+        <p>CSS custom properties keep the palette in one place. Use the toggle in the navigation to swap themes.</p>
+      </div>
+      <article class="showcase theme-card">
+        <div class="theme-card__copy">
+          <span class="mini-label">LIVE THEME PREVIEW</span>
+          <h3>Built on variables.</h3>
+          <p>The same components adapt to both themes because their colors come from shared custom properties.</p>
+          <div class="token-list">
+            <span><i class="swatch swatch--accent"></i> --color-accent</span>
+            <span><i class="swatch swatch--surface"></i> --color-surface</span>
+            <span><i class="swatch swatch--text"></i> --color-text</span>
+          </div>
+        </div>
+        <div class="preview-card">
+          <div class="preview-card__top"><span class="status-dot"></span> SYSTEM STATUS <span class="preview-card__live">LIVE</span></div>
+          <div class="preview-card__metric">98.4<span>%</span></div>
+          <p>Interface consistency</p>
+          <div class="mini-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="section" id="motion" aria-labelledby="motion-title">
+      <div class="section-heading">
+        <p class="eyebrow">02 / KEYFRAME ANIMATIONS</p>
+        <h2 id="motion-title">Motion with a purpose.</h2>
+        <p>Both indicators are animated entirely in CSS. No JavaScript animation loop required.</p>
+      </div>
+      <div class="motion-grid">
+        <article class="showcase motion-card">
+          <span class="mini-label">INDETERMINATE</span>
+          <div class="spinner" role="status" aria-label="Loading"></div>
+          <h3>Loading something good</h3>
+          <p>A rotating border creates a lightweight loading spinner with <code>@keyframes</code>.</p>
+        </article>
+        <article class="showcase motion-card">
+          <span class="mini-label">DETERMINATE</span>
+          <div class="progress-meta"><strong>Uploading assets</strong><span>72%</span></div>
+          <div class="progress-track" role="progressbar" aria-label="Upload progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="72"><span class="progress-fill"></span></div>
+          <h3>Almost there.</h3>
+          <p>The fill animates from zero to its target width using a CSS keyframe.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="details" aria-labelledby="details-title">
+      <div class="section-heading">
+        <p class="eyebrow">03 / PSEUDO-ELEMENTS</p>
+        <h2 id="details-title">Details without extra markup.</h2>
+        <p><code>::before</code> and <code>::after</code> add visual layers while keeping the HTML focused on meaningful content.</p>
+      </div>
+      <div class="detail-grid">
+        <article class="detail-card detail-card--orbit">
+          <span class="mini-label">DECORATIVE ORBIT</span>
+          <h3>Made of CSS.</h3>
+          <p>The orbit and glow are generated by pseudo-elements.</p>
+        </article>
+        <article class="detail-card detail-card--quote">
+          <span class="mini-label">ACCENT MARKER</span>
+          <h3>Small touches matter.</h3>
+          <p>A decorative quote mark is created with <code>::before</code>, not an extra element.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="navigation" aria-labelledby="navigation-title">
+      <div class="section-heading">
+        <p class="eyebrow">04 / SCROLL BEHAVIOUR</p>
+        <h2 id="navigation-title">Stay in the flow.</h2>
+        <p>The header uses <code>position: sticky</code>; anchor links use native smooth scrolling. Try the navigation above.</p>
+      </div>
+      <article class="showcase navigation-note">
+        <div class="navigation-note__icon" aria-hidden="true">↗</div>
+        <div><h3>Sticky by design.</h3><p>Scroll around the page and the navigation remains at the top of the viewport. The CSS also respects reduced-motion preferences.</p></div>
+        <a class="text-link" href="#main-content">Back to top ↑</a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer shell">
+    <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true">C</span> Cynaris <span class="brand__muted">/ CSS LAB</span></a>
+    <p>Built by Damian John Simon · Week 2, Day 1</p>
+    <a href="index.html">Back to internship journal</a>
+  </footer>
+</body>
+</html>
