@@ -294,3 +294,60 @@ I used CIA's explanation to understand the purpose and practical applications of
 ### Day 1 Reflection
 
 Today, I explored several advanced CSS features and understood how modern styling techniques go beyond basic layouts and responsive breakpoints. I gained a better understanding of how CSS can be used to build maintainable, reusable and performance-conscious interfaces.
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Week 2, Day 2: Responsive Landing Page
+
+**Date:** 22 December 2026
+
+### What I worked on
+
+- Built a mobile-first, four-section responsive landing page consisting of a hero, features, testimonials, and footer.
+- Used CSS Flexbox for the navigation layout.
+- Used CSS Grid for the features section.
+- Applied responsive media queries for different screen sizes: 320px, 768px, 1024px, and 1440px.
+- Tested the webpage using five Chrome DevTools device presets.
+- Captured screenshots at three different device sizes and organised them inside a `screenshots` folder.
+
+### What I changed
+
+- Replaced the sample testimonial content and wording with my own.
+- Tested the responsive layout across five device presets.
+- Captured screenshots at three screen sizes and moved them into the `screenshots` folder.
+- Reviewed the layout at different viewport widths to understand how the page adapts to different devices.
+
+### CIA
+
+**What I asked**
+
+Asked for an explanation of responsive and adaptive web design, their differences, and their relevance to modern frontend development.
+
+**What it suggested**
+
+Explained the differences between responsive and adaptive design, including their layout strategies, flexibility, maintenance, and performance considerations. It also highlighted modern CSS features such as Grid, Flexbox, media queries, and Container Queries.
+
+**What I did with it**
+
+Used the explanation to understand the distinction between responsive and adaptive layouts and relate the concepts to the responsive landing page task.
+
+**What I learned**
+
+- **Responsive Design:** Uses flexible layouts, grids, images, and media queries to adapt to different screen sizes.
+- **Adaptive Design:** Uses predefined layouts designed for specific screen-width ranges.
+- **Mobile-first Design:** Starts with the layout for smaller screens and progressively adjusts it for larger screens.
+- **Grid vs Flexbox:** Grid is useful for arranging feature cards in rows and columns, while Flexbox is suitable for arranging navigation items along a single direction.
+- **Root Font Size:** Changing the root font size at larger breakpoints can help scale elements that use `rem` units consistently.
+- **Modern Development:** Responsive design is generally preferred for standard web applications because it provides flexibility across different screen sizes with a single layout system.
+
+### What I learned
+
+- Understood how mobile-first design helps create layouts that work on smaller screens before expanding to larger devices.
+- Learned how CSS Grid and Flexbox serve different layout purposes.
+- Understood how media queries control layout changes at specific breakpoints.
+- Learned the difference between responsive and adaptive design.
+- Gained practical experience testing responsive layouts using Chrome DevTools.
+
+### Day 2 Reflection
+
+Today's task helped me understand how responsive layouts work in practice. Building the landing page gave me experience combining CSS Grid, Flexbox, and media queries to organise content across different screen sizes. Testing with Chrome DevTools also helped me identify how layouts behave on different devices and understand the importance of checking responsiveness rather than relying on desktop appearance alone.
