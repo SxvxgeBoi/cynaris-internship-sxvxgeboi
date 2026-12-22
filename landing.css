@@ -1,0 +1,142 @@
+/* MOBILE-FIRST: the base styles are the 320px phone layout.
+   Each media query below only ADDS rules as the screen grows.
+   Breakpoints use em: 48em = 768px, 64em = 1024px, 90em = 1440px at the default font size. */
+
+:root {
+  --ink: #14202e;
+  --bg: #f7f8fa;
+  --surface: #ffffff;
+  --accent: #1a5fb4;
+  --dark: #0e1726;
+  --amber: #f2a33a;
+  --border: #d3dae6;
+  --soft: #eaf0f8;
+  --radius: 0.75rem;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { font-size: 100%; scroll-behavior: smooth; scroll-padding-top: 1rem; }
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+a { color: var(--accent); }
+a:focus-visible { outline: 0.2rem solid var(--amber); outline-offset: 0.15rem; }
+
+/* Width shrinks with the screen and stops growing on large monitors */
+.container { width: min(100% - 2rem, 64rem); margin-inline: auto; }
+
+/* Hidden until a keyboard user tabs to it */
+.skip-link { position: absolute; left: -100vw; }
+.skip-link:focus { left: 1rem; top: 1rem; z-index: 10; padding: 0.5rem 1rem; background: var(--surface); }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border: 0.125rem solid var(--amber);
+  border-radius: var(--radius);
+  background: var(--amber);
+  color: var(--dark);
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+.btn--ghost { background: transparent; border-color: #ffffff; color: #ffffff; }
+
+/* ---------- Navigation (FLEXBOX) ---------- */
+.site-header { background: var(--dark); color: #ffffff; }
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;               /* lets items wrap on a 320px screen instead of overflowing */
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  padding-block: 0.75rem;
+}
+.nav__logo { font-size: 1.25rem; font-weight: 700; color: #ffffff; text-decoration: none; }
+.nav__links { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin: 0; padding: 0; list-style: none; }
+.nav__links a { display: inline-block; padding: 0.5rem 0.25rem; color: #e9eef6; text-decoration: none; }
+.nav__links a:hover { text-decoration: underline; }
+
+/* ---------- Hero ---------- */
+.hero { padding-block: 3rem; background: var(--dark); color: #e9eef6; }
+.hero__inner { display: grid; gap: 2rem; }
+.hero h1 { margin: 0 0 1rem; color: #ffffff; font-size: clamp(1.9rem, 7vw, 3.5rem); line-height: 1.15; }
+.hero p { max-width: 36rem; font-size: 1.125rem; }
+.hero__actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1.5rem; }
+
+/* A small mock course card built with CSS, so the hero needs no image file */
+.course-card { padding: 1.5rem; border-radius: var(--radius); background: var(--surface); color: var(--ink); }
+.course-card h2 { margin: 0 0 0.5rem; font-size: 1.25rem; }
+.progress { height: 0.75rem; overflow: hidden; border-radius: 1rem; background: var(--border); }
+.progress__bar { width: 70%; height: 100%; background: var(--accent); }
+
+/* ---------- Shared section styles ---------- */
+.section { padding-block: 3rem; }
+.section__title { margin: 0 0 0.5rem; font-size: clamp(1.5rem, 5vw, 2.25rem); line-height: 1.2; }
+.section__intro { max-width: 40rem; margin: 0 0 2rem; }
+
+/* ---------- Features (GRID) ---------- */
+.features { display: grid; grid-template-columns: 1fr; gap: 1.25rem; margin: 0; padding: 0; list-style: none; }
+.feature {
+  padding: 1.5rem;
+  border: thin solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.feature h3 { margin: 0 0 0.5rem; color: var(--accent); }
+
+/* ---------- Testimonials ---------- */
+.testimonials { background: var(--soft); }
+.quotes { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+.quote { margin: 0; padding: 1.5rem; border-radius: var(--radius); background: var(--surface); }
+.quote blockquote { margin: 0 0 1rem; }
+.quote figcaption { font-weight: 700; }
+
+/* ---------- Footer ---------- */
+.site-footer { padding-block: 2rem; background: var(--dark); color: #e9eef6; }
+.footer__inner { display: flex; flex-direction: column; gap: 1rem; }
+.footer__links { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin: 0; padding: 0; list-style: none; }
+.site-footer a { color: #9cc9ff; }
+
+/* Lift effects only on devices that can really hover, so phones don't get a stuck hover */
+@media (hover: hover) {
+  .btn:hover { transform: translateY(-0.125rem); }
+  .feature:hover { transform: translateY(-0.25rem); box-shadow: 0 0.5rem 1.25rem rgba(0, 0, 0, 0.12); }
+}
+
+/* ---------- Tablet: 768px ---------- */
+@media (min-width: 48em) {
+  .hero { padding-block: 4rem; }
+  .features { grid-template-columns: repeat(2, 1fr); }
+  .footer__inner { flex-direction: row; align-items: center; justify-content: space-between; }
+}
+
+/* ---------- Small desktop: 1024px ---------- */
+@media (min-width: 64em) {
+  .section { padding-block: 4.5rem; }
+  .hero__inner { grid-template-columns: 1.1fr 0.9fr; align-items: center; }
+  .features { grid-template-columns: repeat(3, 1fr); }
+  .quotes { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* ---------- Large desktop: 1440px ----------
+   Raising the root font size scales every rem value up, so the whole page grows together. */
+@media (min-width: 90em) {
+  html { font-size: 112.5%; }
+  .container { width: min(100% - 4rem, 80rem); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
