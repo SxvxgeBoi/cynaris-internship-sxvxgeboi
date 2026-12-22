@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Without the viewport tag, phones pretend to be wide and the media queries do nothing -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EduIndia LMS | Learn Online, Track Your Progress</title>
+  <meta name="description" content="Practice landing page for EduIndia LMS, a learning platform with video courses, quizzes, progress tracking and certificates.">
+  <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="nav__logo" href="#top">EduIndia LMS</a>
+        <ul class="nav__links">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Section 1: Hero -->
+    <section id="top" class="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div>
+          <h1 id="hero-title">Learn at your own pace, and see your progress grow</h1>
+          <p>Video lessons, quizzes and certificates in one place, with a discussion forum for every course.</p>
+          <div class="hero__actions">
+            <a class="btn" href="#features">Explore features</a>
+            <a class="btn btn--ghost" href="#testimonials">Student stories</a>
+          </div>
+        </div>
+        <div class="course-card">
+          <h2>Intro to Web Development</h2>
+          <p>Lesson 7 of 10</p>
+          <div class="progress" aria-hidden="true"><div class="progress__bar"></div></div>
+          <p>70% complete</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Features (CSS Grid) -->
+    <section id="features" class="section" aria-labelledby="features-title">
+      <div class="container">
+        <h2 id="features-title" class="section__title">Everything a learner needs</h2>
+        <p class="section__intro">Six tools that work together, from the first lesson to the final certificate.</p>
+        <ul class="features">
+          <li class="feature"><h3>Video lessons</h3><p>Watch courses on any device, and pick up where you left off.</p></li>
+          <li class="feature"><h3>Quizzes</h3><p>Test yourself after each lesson and get graded instantly.</p></li>
+          <li class="feature"><h3>Progress tracking</h3><p>A clear progress bar shows how far you have come.</p></li>
+          <li class="feature"><h3>Certificates</h3><p>Finish a course and download your certificate as a PDF.</p></li>
+          <li class="feature"><h3>Discussion forums</h3><p>Ask questions and help others in a forum for every course.</p></li>
+          <li class="feature"><h3>Free and paid courses</h3><p>Start with free courses, then unlock more when you are ready.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Section 3: Testimonials. These are sample quotes, so replace them with real ones before publishing. -->
+    <section id="testimonials" class="section testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <h2 id="testimonials-title" class="section__title">What learners say (sample quotes)</h2>
+        <div class="quotes">
+          <figure class="quote">
+            <blockquote><p>The progress bar kept me motivated to finish every course.</p></blockquote>
+            <figcaption>Aarav, sample student</figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote><p>Quizzes after each lesson helped me remember what I learned.</p></blockquote>
+            <figcaption>Meera, sample student</figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote><p>The course forum made it easy to get help when I was stuck.</p></blockquote>
+            <figcaption>Kabir, sample student</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Section 4: Footer -->
+  <footer id="contact" class="site-footer">
+    <div class="container footer__inner">
+      <p>&copy; 2026 EduIndia LMS practice page. Built by Damian John Simon.</p>
+      <ul class="footer__links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#top">Back to top</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

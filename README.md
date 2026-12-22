@@ -159,3 +159,21 @@ Open **[Advanced CSS Lab](advanced-css.html)** to explore:
 Open `advanced-css.html` in a browser. The page uses plain HTML, CSS and JavaScript; no build tools or dependencies are required.
 
 The theme preference is saved in the browser's local storage. Motion is reduced when the operating system requests reduced motion.
+
+
+## Responsive Landing Page
+
+A mobile-first landing page with four sections (hero, features, testimonials and footer), built with CSS Grid for the features, Flexbox for the navigation, and media queries.
+
+**Breakpoints:** 320px (base styles), 768px, 1024px and 1440px.
+
+**Files:** `landing.html` and `landing.css`.
+
+### Screenshots (Chrome DevTools device mode)
+
+| Mobile (320px) | Tablet (768px) | Desktop (1440px) |
+|---|---|---|
+| ![Mobile](screenshots/landing-320.png) | ![Tablet](screenshots/landing-768.png) | ![Desktop](screenshots/landing-1440.png) |
+
+### How to view it
+Open `landing.html` in a browser, then press F12 and Ctrl+Shift+M to try different device sizes.
