@@ -351,3 +351,57 @@ Used the explanation to understand the distinction between responsive and adapti
 ### Day 2 Reflection
 
 Today's task helped me understand how responsive layouts work in practice. Building the landing page gave me experience combining CSS Grid, Flexbox, and media queries to organise content across different screen sizes. Testing with Chrome DevTools also helped me identify how layouts behave on different devices and understand the importance of checking responsiveness rather than relying on desktop appearance alone.
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Week 2, Day 3: JavaScript ES6+ Fundamentals
+
+**Date:** 23 December 2026
+
+### What I worked on
+- Practised JavaScript ES6+ concepts using arrow functions, default parameters, rest and spread operators.
+- Created 10 functions demonstrating arrays, objects, destructuring, and modern JavaScript syntax.
+- Implemented asynchronous API requests using Promises and `async/await`.
+- Used JSONPlaceholder to practise fetching and displaying API data.
+- Integrated the JavaScript practical output into the existing internship journal.
+
+### What I changed
+- Added `js_fundamentals.js` containing the 10 JavaScript functions and asynchronous API examples.
+- Updated the existing `index.html` to integrate the JavaScript Fundamentals section.
+- Added output areas to display practical results.
+- Committed the changes and submitted a Pull Request.
+
+### CIA
+
+**What I asked**
+
+Help me understand JavaScript's asynchronous execution, particularly the Event Loop, Call Stack, Microtask Queue, and Macrotask Queue, and how these concepts relate to API requests.
+
+**What it suggested**
+
+The explanation covered:
+- How the Call Stack handles synchronous JavaScript execution.
+- How asynchronous callbacks are handled through task queues.
+- How Promises use the Microtask Queue, while timers such as `setTimeout` use the Macrotask Queue.
+- How the Event Loop coordinates execution once the Call Stack is empty.
+- A practical execution-order example demonstrating why Promise callbacks run before timer callbacks.
+- How these concepts relate to `fetch()` and API integration.
+
+**What I did with it**
+
+[Add how you used or applied the explanation during your study or practical work.]
+
+**What I learned**
+
+I learned how JavaScript manages asynchronous operations despite being single-threaded. I also understood the execution priority of microtasks and macrotasks and how the Event Loop coordinates asynchronous callbacks.
+
+### What I learned
+- Arrow functions, default parameters, rest and spread operators.
+- Array methods such as `map()`, `filter()`, and `reduce()`.
+- Object destructuring and spread syntax.
+- Promise handling with `.then()` and `.catch()`.
+- Asynchronous execution using `async/await` and `try/catch`.
+- The role of the Event Loop, Call Stack, Microtask Queue, and Macrotask Queue.
+
+### Day 3 Reflection
+This session helped me connect modern JavaScript syntax with practical asynchronous programming. Implementing API requests and exploring the Event Loop gave me a better understanding of how JavaScript handles operations without blocking the main execution flow.
