@@ -1,62 +1,707 @@
+
 <!DOCTYPE html>
-<!-- lang tells screen readers which language to use for pronunciation -->
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <!-- viewport makes the page scale correctly on phones -->
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- title and description are what search engines show in results -->
-  <title>My Internship Journal | Cynaris Full Stack Internship</title>
-  <meta name="description" content="A learning journal documenting my Full Stack Development internship at Cynaris, starting with HTML5 structure and semantics.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="My Full Stack Development internship journal at Cynaris Solutions.">
+
+  <title>Devlog | Cynaris Internship</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
   <style>
-    body { font-family: system-ui, sans-serif; line-height: 1.6; margin: 0; color: #1a1a1a; }
-    header, main, footer { max-width: 60rem; margin: 0 auto; padding: 1rem; }
-    nav ul { display: flex; gap: 1.5rem; list-style: none; padding: 0; flex-wrap: wrap; }
-    main { display: grid; grid-template-columns: 2fr 1fr; gap: 2rem; }
-    a { color: #0b5cad; }
-    a:focus-visible { outline: 3px solid #0b5cad; outline-offset: 2px; }
-    .skip-link { position: absolute; left: -999px; }
-    .skip-link:focus { left: 1rem; top: 1rem; background: #fff; padding: 0.5rem; }
-    .feature-link { display: inline-block; margin-top: 0.5rem; padding: 0.65rem 0.9rem; border-radius: 0.5rem; background: #0b5cad; color: #fff; text-decoration: none; }
-    @media (max-width: 40rem) { main { grid-template-columns: 1fr; } }
+    :root {
+      --background: #0c0c12;
+      --surface: #14141e;
+      --surface-light: #1c1c29;
+      --border: #29293a;
+      --text: #f2f0fa;
+      --muted: #9694aa;
+      --accent: #a78bfa;
+      --accent-dark: #7c3aed;
+      --green: #86efac;
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 100px;
+    }
+
+    body {
+      background:
+        radial-gradient(ellipse at 15% 0%, #281b462e, transparent 38%),
+        radial-gradient(ellipse at 90% 35%, #30205220, transparent 35%),
+        var(--background);
+      color: var(--text);
+      font-family: "Inter", sans-serif;
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, a {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: 20px;
+      z-index: 100;
+      background: var(--accent);
+      color: #100c1c;
+      padding: 10px 16px;
+      border-radius: 8px;
+    }
+
+    .skip-link:focus {
+      top: 20px;
+    }
+
+    /* NAVIGATION */
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: #0c0c12eF;
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-container {
+      max-width: 1150px;
+      margin: auto;
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .brand-icon {
+      width: 36px;
+      height: 36px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, #a78bfa, #7c3aed);
+      color: #100c1c;
+      border-radius: 10px;
+      font-weight: 800;
+    }
+
+    .brand span:last-child {
+      color: var(--accent);
+    }
+
+    nav ul {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      transition: color 0.2s ease;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    /* PAGE LAYOUT */
+
+    .container {
+      width: min(1100px, calc(100% - 40px));
+      margin: auto;
+    }
+
+    /* HERO */
+
+    .hero {
+      padding: 100px 0 70px;
+      position: relative;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 7px 13px;
+      border: 1px solid #a78bfa40;
+      background: #a78bfa12;
+      border-radius: 50px;
+      color: var(--accent);
+      font-family: "DM Mono", monospace;
+      font-size: 11px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 25px;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      background: var(--green);
+      border-radius: 50%;
+      box-shadow: 0 0 12px var(--green);
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 7vw, 68px);
+      line-height: 1.12;
+      letter-spacing: -3px;
+      max-width: 750px;
+      margin-bottom: 22px;
+    }
+
+    .gradient-text {
+      background: linear-gradient(100deg, #c4b5fd, #8b5cf6);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-description {
+      max-width: 620px;
+      color: var(--muted);
+      font-size: 16px;
+      margin-bottom: 30px;
+    }
+
+    .hero-meta {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .tag {
+      background: var(--surface-light);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 12px;
+      color: #c8c4da;
+      font-family: "DM Mono", monospace;
+      font-size: 11px;
+    }
+
+    /* STAT CARDS */
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 65px;
+    }
+
+    .stat-card {
+      background: linear-gradient(145deg, #191927, #12121b);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 23px;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .stat-card:hover {
+      transform: translateY(-4px);
+      border-color: #a78bfa70;
+    }
+
+    .stat-number {
+      font-size: 34px;
+      font-weight: 800;
+      color: var(--accent);
+      letter-spacing: -1px;
+    }
+
+    .stat-label {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 3px;
+    }
+
+    /* MAIN CONTENT */
+
+    .section-heading {
+      margin-bottom: 22px;
+    }
+
+    .section-label {
+      font-family: "DM Mono", monospace;
+      color: var(--accent);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+    }
+
+    .section-heading h2 {
+      font-size: 25px;
+      letter-spacing: -0.7px;
+    }
+
+    .content-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(230px, 0.9fr);
+      gap: 24px;
+      align-items: start;
+      padding-bottom: 80px;
+    }
+
+    .main-column {
+      min-width: 0;
+    }
+
+    .panel {
+      background: linear-gradient(145deg, #181824, #12121b);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      margin-bottom: 20px;
+    }
+
+    .panel h2 {
+      font-size: 20px;
+      margin-bottom: 12px;
+    }
+
+    .panel h3 {
+      font-size: 15px;
+      margin: 20px 0 8px;
+      color: #d8d2ed;
+    }
+
+    .panel p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .panel ul {
+      padding-left: 20px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .panel li {
+      margin: 6px 0;
+    }
+
+    .feature-link {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 10px 16px;
+      background: #a78bfa18;
+      border: 1px solid #a78bfa50;
+      color: var(--accent);
+      border-radius: 9px;
+      font-size: 13px;
+      font-weight: 600;
+      transition: background 0.2s;
+    }
+
+    .feature-link:hover {
+      background: #a78bfa30;
+    }
+
+    /* JAVASCRIPT LAB */
+
+    .lab-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    .lab-badge {
+      color: var(--green);
+      background: #86efac12;
+      border: 1px solid #86efac35;
+      padding: 5px 10px;
+      border-radius: 30px;
+      font-family: "DM Mono", monospace;
+      font-size: 10px;
+    }
+
+    .lab-description {
+      margin-bottom: 22px;
+    }
+
+    #output {
+      display: grid;
+      gap: 12px;
+    }
+
+    #output section {
+      min-width: 0;
+      background: #0d0d15;
+      border: 1px solid #29293a;
+      border-radius: 11px;
+      padding: 16px;
+      transition: border-color 0.2s;
+    }
+
+    #output section:hover {
+      border-color: #a78bfa70;
+    }
+
+    #output h3 {
+      color: var(--accent);
+      font-family: "DM Mono", monospace;
+      font-size: 12px;
+      margin: 0 0 10px;
+    }
+
+    #output pre {
+      color: #d4d4e3;
+      font-family: "DM Mono", monospace;
+      font-size: 12px;
+      line-height: 1.8;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+
+    /* SIDEBAR */
+
+    .sidebar {
+      position: sticky;
+      top: 90px;
+    }
+
+    .sidebar .panel {
+      padding: 21px;
+    }
+
+    .tool-list {
+      list-style: none;
+      padding: 0 !important;
+    }
+
+    .tool-list li {
+      padding: 11px 0;
+      border-bottom: 1px solid var(--border);
+      color: #c8c4da;
+      font-size: 13px;
+    }
+
+    .tool-list li:last-child {
+      border-bottom: none;
+    }
+
+    .tool-list li::before {
+      content: "↗";
+      color: var(--accent);
+      margin-right: 10px;
+    }
+
+    .about-card {
+      background: linear-gradient(145deg, #211936, #151320);
+      border: 1px solid #a78bfa40;
+    }
+
+    .about-card h3 {
+      color: var(--accent);
+      margin-top: 0;
+    }
+
+    /* FOOTER */
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 30px 20px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    footer a {
+      color: var(--accent);
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 760px) {
+      .nav-container {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav ul {
+        gap: 15px;
+      }
+
+      .hero {
+        padding: 65px 0 45px;
+      }
+
+      .hero h1 {
+        letter-spacing: -1.5px;
+      }
+
+      .content-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .sidebar {
+        position: static;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        width: min(100% - 28px, 1100px);
+      }
+
+      .stats {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+
+      .stat-card {
+        padding: 17px;
+      }
+
+      .panel {
+        padding: 19px;
+      }
+
+      nav ul {
+        gap: 10px 15px;
+      }
+
+      nav a {
+        font-size: 12px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
   </style>
+
+  <script src="./js_fundamentals.js" defer></script>
 </head>
+
 <body>
+
   <a class="skip-link" href="#main-content">Skip to main content</a>
-  <header>
-    <h1>My Internship Journal</h1>
-    <p>Full Stack Development at Cynaris</p>
-    <nav aria-label="Main navigation">
-      <ul>
-        <li><a href="#day-1" aria-current="page">Day 1</a></li>
-        <li><a href="#tools">Tools</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="advanced-css.html">Week 2 · Day 1: Advanced CSS</a></li>
-      </ul>
-    </nav>
+
+  <!-- NAVIGATION -->
+  <header class="navbar">
+    <div class="nav-container">
+
+      <a href="#home" class="brand" aria-label="Devlog home">
+        <span class="brand-icon">&lt;/&gt;</span>
+        DEV<span>LOG</span>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#journal">Journal</a></li>
+          <li><a href="#js-fundamentals">JavaScript</a></li>
+          <li><a href="#tools">Tools</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </nav>
+
+    </div>
   </header>
+
   <main id="main-content">
-    <article id="day-1" aria-labelledby="day-1-title">
-      <h2 id="day-1-title">Day 1: HTML5 Structure and Semantics</h2>
-      <p>Semantic elements describe the role of content, which helps screen readers, search engines and other developers.</p>
-      <section aria-labelledby="learned-title">
-        <h3 id="learned-title">What I learned</h3>
-        <p>A &lt;div&gt; says nothing about its content, while &lt;nav&gt;, &lt;main&gt; and &lt;footer&gt; do.</p>
-      </section>
-      <section aria-labelledby="next-title">
-        <h3 id="next-title">What I will build next</h3>
-        <p>Explore the Week 2 Day 1 advanced CSS practice page.</p>
-        <a class="feature-link" href="advanced-css.html">Open Advanced CSS Lab →</a>
-      </section>
-    </article>
-    <aside id="tools" aria-labelledby="tools-title">
-      <h2 id="tools-title">My tools</h2>
-      <ul><li>Git and GitHub</li><li>VS Code</li><li>Node.js and npm</li></ul>
-    </aside>
+
+    <!-- HERO -->
+    <section class="hero container" id="home">
+
+      <div class="eyebrow">
+        <span class="status-dot"></span>
+        Currently learning · Full Stack Development
+      </div>
+
+      <h1>
+        Building things.<br>
+        <span class="gradient-text">Learning everything.</span>
+      </h1>
+
+      <p class="hero-description">
+        A personal development journal documenting my journey
+        through the Cynaris Solutions Full Stack Development
+        internship. Learning, experimenting, breaking things
+        and figuring out how they work.
+      </p>
+
+      <div class="hero-meta">
+        <span class="tag">CYNARIS SOLUTIONS</span>
+        <span class="tag">WEEK 02</span>
+        <span class="tag">DAY 03</span>
+      </div>
+
+    </section>
+
+    <!-- STATS -->
+    <section class="stats container" aria-label="Learning statistics">
+
+      <div class="stat-card">
+        <div class="stat-number">10</div>
+        <div class="stat-label">JavaScript functions</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-number">02</div>
+        <div class="stat-label">Asynchronous approaches</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-number">ES6+</div>
+        <div class="stat-label">Modern JavaScript</div>
+      </div>
+
+    </section>
+
+    <!-- CONTENT -->
+    <div class="content-grid container">
+
+      <div class="main-column">
+
+        <!-- EXISTING JOURNAL -->
+        <article id="journal" class="panel">
+
+          <div class="section-label">01 / Journal</div>
+
+          <h2>HTML5 Structure & Semantics</h2>
+
+          <p>
+            Semantic HTML describes the purpose of different
+            sections of a webpage. It improves accessibility,
+            readability and maintainability.
+          </p>
+
+          <h3>What I learned</h3>
+
+          <p>
+            A &lt;div&gt; is a generic container, while elements
+            like &lt;nav&gt;, &lt;main&gt;, &lt;article&gt; and
+            &lt;footer&gt; communicate the structure of a page.
+          </p>
+
+          <h3>Previous practical work</h3>
+
+          <p>
+            Building structured web pages and exploring modern
+            CSS techniques.
+          </p>
+
+          <a class="feature-link" href="advanced-css.html">
+            Explore Advanced CSS Lab →
+          </a>
+
+        </article>
+
+        <!-- JAVASCRIPT LAB -->
+        <section id="js-fundamentals" class="panel">
+
+          <div class="lab-header">
+            <div class="section-label">02 / Practical Lab</div>
+            <span class="lab-badge">● ACTIVE SESSION</span>
+          </div>
+
+          <h2>JavaScript Fundamentals</h2>
+
+          <p class="lab-description">
+            Exploring arrow functions, default parameters,
+            rest and spread operators, arrays, objects,
+            Promises, async/await and the Fetch API.
+          </p>
+
+          <div id="output" aria-live="polite">
+            <p>Loading JavaScript examples...</p>
+          </div>
+
+        </section>
+
+      </div>
+
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+
+        <section class="panel" id="tools">
+
+          <div class="section-label">03 / Workspace</div>
+
+          <h2>My Toolkit</h2>
+
+          <ul class="tool-list">
+            <li>Visual Studio Code</li>
+            <li>HTML5 & CSS3</li>
+            <li>JavaScript ES6+</li>
+            <li>Git & GitHub</li>
+            <li>Node.js & npm</li>
+            <li>Chrome DevTools</li>
+          </ul>
+
+        </section>
+
+        <section class="panel about-card" id="about">
+
+          <div class="section-label">04 / About</div>
+
+          <h3>The Developer</h3>
+
+          <p>
+            An MCA student learning Full Stack Development
+            through hands-on projects, daily challenges
+            and practical experimentation.
+          </p>
+
+        </section>
+
+      </aside>
+
+    </div>
+
   </main>
-  <footer id="about">
-    <p>Built by Damian John Simon as part of the Cynaris internship.</p>
-    <p><a href="mailto:internship@cynarissolutions.com">Contact the internship team</a></p>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Designed & built during my Cynaris Solutions internship.</p>
+    <p>Keep learning. Keep building. Keep shipping.</p>
   </footer>
+
 </body>
 </html>
