@@ -405,3 +405,54 @@ I learned how JavaScript manages asynchronous operations despite being single-th
 
 ### Day 3 Reflection
 This session helped me connect modern JavaScript syntax with practical asynchronous programming. Implementing API requests and exploring the Event Loop gave me a better understanding of how JavaScript handles operations without blocking the main execution flow.
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Week 2, Day 4: DOM Manipulation – Dynamic To-Do List
+
+**Date:** 24 December 2026
+
+### What I worked on
+- Developed a dynamic To-Do List application using HTML, CSS, and JavaScript.
+- Implemented adding, completing, and deleting tasks.
+- Practised DOM manipulation using `querySelector()`, `createElement()`, `appendChild()`, `removeChild()`, and `classList`.
+- Implemented event delegation for dynamically generated task elements.
+- Used localStorage to save and restore tasks after page reloads.
+
+### What I changed
+- Created `todo_app/index.html` for the application interface.
+- Created `todo_app/script.js` for DOM manipulation, event handling, and localStorage functionality.
+
+### CIA
+
+**What I asked**
+
+What is event delegation and why is it better than adding listeners to each element?
+
+**What it suggested**
+
+The response explained Event Delegation as a technique where a single event listener is attached to a parent element to handle events triggered by its child elements. It covered event bubbling, using `event.target` and `closest()` to identify the interacted element, and compared individual event listeners with event delegation.
+
+It also provided a practical example of removing dynamically generated list items and discussed the relevance of event delegation in interactive applications and single-page applications.
+
+**What I did with it**
+
+Used the explanation to understand event bubbling and how a parent element can handle interactions with dynamically generated child elements. Applied event delegation in the To-Do List application to manage task completion and deletion through a single event listener on the task list.
+
+**What I learned**
+
+- Event delegation reduces the need for individual event listeners on child elements.
+- Event bubbling allows events to travel from child elements to their parent elements.
+- `event.target` identifies the element that triggered an event.
+- `closest()` helps identify the relevant ancestor element.
+- Event delegation works with dynamically generated elements without attaching new listeners every time.
+
+### What I learned
+- How JavaScript dynamically creates and modifies HTML elements.
+- How event delegation handles events from dynamically generated elements.
+- How `classList` can be used to update element styling and states.
+- How localStorage stores and retrieves browser data.
+- How to restore application data when a page loads.
+
+### Day 4 Reflection
+Built an interactive To-Do List application and gained practical experience with DOM manipulation, event delegation, and browser storage. The exercise helped connect JavaScript concepts with real-world interactive UI development.
