@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do List | Cynaris Internship</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: 'Inter', sans-serif;
+            background: #0d0f18;
+            color: #f1f2f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 24px;
+        }
+
+        .todo-container {
+            width: 100%;
+            max-width: 600px;
+            padding: 36px;
+            background: #171a28;
+            border: 1px solid #292d42;
+            border-radius: 18px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        .eyebrow {
+            color: #a78bfa;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+        }
+
+        h1 {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #9297ac;
+            font-size: 14px;
+            margin-bottom: 28px;
+            line-height: 1.6;
+        }
+
+        .input-group {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 24px;
+        }
+
+        input {
+            flex: 1;
+            min-width: 0;
+            padding: 14px;
+            background: #101321;
+            border: 1px solid #30354e;
+            border-radius: 9px;
+            color: #fff;
+            font: inherit;
+            outline: none;
+        }
+
+        input:focus {
+            border-color: #8b5cf6;
+        }
+
+        button {
+            border: none;
+            border-radius: 9px;
+            cursor: pointer;
+            font: inherit;
+            font-weight: 600;
+            transition: 0.2s ease;
+        }
+
+        #addTask {
+            padding: 0 20px;
+            background: #8b5cf6;
+            color: white;
+        }
+
+        #addTask:hover {
+            background: #7c3aed;
+        }
+
+        .list-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 14px;
+        }
+
+        .list-heading h2 {
+            font-size: 15px;
+        }
+
+        #taskCount {
+            color: #a78bfa;
+            font-size: 12px;
+        }
+
+        #taskList {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .task-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 14px;
+            background: #101321;
+            border: 1px solid #292d42;
+            border-radius: 10px;
+        }
+
+        .task-text {
+            flex: 1;
+            overflow-wrap: anywhere;
+            font-size: 14px;
+        }
+
+        .task-item.completed .task-text {
+            color: #777d93;
+            text-decoration: line-through;
+        }
+
+        .task-actions {
+            display: flex;
+            gap: 7px;
+        }
+
+        .complete-btn,
+        .delete-btn {
+            padding: 8px 10px;
+            font-size: 12px;
+        }
+
+        .complete-btn {
+            background: #233b35;
+            color: #6ee7b7;
+        }
+
+        .delete-btn {
+            background: #40252e;
+            color: #fda4af;
+        }
+
+        .complete-btn:hover,
+        .delete-btn:hover {
+            filter: brightness(1.2);
+        }
+
+        #emptyMessage {
+            padding: 28px 10px;
+            text-align: center;
+            color: #777d93;
+            font-size: 13px;
+        }
+
+        @media (max-width: 480px) {
+            .todo-container {
+                padding: 24px 18px;
+            }
+
+            h1 {
+                font-size: 25px;
+            }
+
+            .input-group {
+                flex-direction: column;
+            }
+
+            #addTask {
+                padding: 13px;
+            }
+
+            .task-item {
+                flex-wrap: wrap;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="todo-container">
+        <p class="eyebrow">CYNARIS INTERNSHIP · WEEK 2</p>
+        <h1>My To-Do List</h1>
+        <p class="subtitle">Organise your tasks, track your progress, and get things done.</p>
+
+        <form id="taskForm" class="input-group">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="What needs to be done?"
+                maxlength="150"
+                autocomplete="off"
+                aria-label="New task"
+            >
+            <button type="submit" id="addTask">Add Task</button>
+        </form>
+
+        <div class="list-heading">
+            <h2>Your Tasks</h2>
+            <span id="taskCount">0 tasks</span>
+        </div>
+
+        <ul id="taskList" aria-live="polite"></ul>
+
+        <p id="emptyMessage">No tasks yet. Add one to get started!</p>
+    </main>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
