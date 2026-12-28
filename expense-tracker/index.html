@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A responsive personal expense tracker to manage spending and monitor expenses.">
+    <title>Pennywise | Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="topbar">
+        <a href="#" class="brand"><span>✦</span> Pennywise</a>
+        <span class="topbar-label">PERSONAL FINANCE TRACKER</span>
+    </header>
+
+    <main class="container">
+        <section class="welcome">
+            <div>
+                <p class="eyebrow">YOUR MONEY, YOUR CONTROL</p>
+                <h1>Expense Tracker</h1>
+                <p class="subtitle">Keep track of where your money goes.</p>
+            </div>
+            <div class="date-display" id="todayDate"></div>
+        </section>
+
+        <section class="summary-grid" aria-label="Expense summary">
+            <article class="summary-card balance-card">
+                <p>Total Expenses</p>
+                <h2 id="totalExpenses">₹0.00</h2>
+                <span>All recorded spending</span>
+            </article>
+
+            <article class="summary-card">
+                <p>Transactions</p>
+                <h2 id="transactionCount">0</h2>
+                <span>Recorded transactions</span>
+            </article>
+
+            <article class="summary-card">
+                <p>Average Expense</p>
+                <h2 id="averageExpense">₹0.00</h2>
+                <span>Per transaction</span>
+            </article>
+        </section>
+
+        <section class="content-grid">
+            <article class="panel form-panel">
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">NEW TRANSACTION</p>
+                        <h2>Add an Expense</h2>
+                    </div>
+                    <span class="heading-icon">＋</span>
+                </div>
+
+                <form id="expenseForm">
+                    <label for="expenseTitle">Expense name</label>
+                    <input
+                        type="text"
+                        id="expenseTitle"
+                        placeholder="e.g. Groceries"
+                        maxlength="60"
+                        required
+                    >
+
+                    <label for="expenseAmount">Amount (₹)</label>
+                    <input
+                        type="number"
+                        id="expenseAmount"
+                        placeholder="0.00"
+                        min="0.01"
+                        max="1000000000"
+                        step="0.01"
+                        required
+                    >
+
+                    <label for="expenseCategory">Category</label>
+                    <select id="expenseCategory" required>
+                        <option value="Food">Food</option>
+                        <option value="Transport">Transport</option>
+                        <option value="Shopping">Shopping</option>
+                        <option value="Bills">Bills</option>
+                        <option value="Entertainment">Entertainment</option>
+                        <option value="Education">Education</option>
+                        <option value="Health">Health</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                    <label for="expenseDate">Date</label>
+                    <input type="date" id="expenseDate" required>
+
+                    <button type="submit" class="primary-button">
+                        Add Expense <span>→</span>
+                    </button>
+                </form>
+            </article>
+
+            <article class="panel history-panel">
+                <div class="panel-heading history-heading">
+                    <div>
+                        <p class="eyebrow">TRANSACTION HISTORY</p>
+                        <h2>Your Expenses</h2>
+                    </div>
+                    <select id="categoryFilter" aria-label="Filter by category">
+                        <option value="All">All categories</option>
+                        <option value="Food">Food</option>
+                        <option value="Transport">Transport</option>
+                        <option value="Shopping">Shopping</option>
+                        <option value="Bills">Bills</option>
+                        <option value="Entertainment">Entertainment</option>
+                        <option value="Education">Education</option>
+                        <option value="Health">Health</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div id="expenseList" class="expense-list" aria-live="polite">
+                    <p class="empty-state">No expenses recorded yet.</p>
+                </div>
+
+                <div class="history-footer">
+                    <span id="visibleCount">Showing 0 transactions</span>
+                    <button type="button" id="clearAllButton" class="clear-button">
+                        Clear all
+                    </button>
+                </div>
+            </article>
+        </section>
+
+        <footer>
+            <p>Built with HTML, CSS & JavaScript</p>
+            <p>Week 2 · Day 5 · Cynaris Internship</p>
+        </footer>
+    </main>
+</body>
+</html>
