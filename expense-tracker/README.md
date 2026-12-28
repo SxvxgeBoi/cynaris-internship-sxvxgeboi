@@ -50,7 +50,7 @@ expense-tracker/
 
 ## Live Demo
 
-[View Pennywise Expense Tracker](https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY/expense-tracker/)
+[View Pennywise Expense Tracker](https://github.com/SxvxgeBoi/cynaris-internship-sxvxgeboi/tree/main/expense-tracker)
 
 ## Learning Outcomes
 
