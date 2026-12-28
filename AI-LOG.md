@@ -520,32 +520,22 @@ The challenge provided practical experience in frontend development, responsive 
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-
 ## Week 3, Day 1: PHP Fundamentals
 
-**Date:** December 28, 2026
+**Date:** 28 December 2026
 
 ### What I worked on
 
-Worked on the PHP Fundamentals task, focusing on PHP syntax, variables, arrays, loops, conditional statements, functions, form handling, server-side validation, and sessions.
+Worked on PHP fundamentals, focusing on variables, arrays, loops, conditional statements, functions, form handling, server-side validation, superglobals, and sessions.
 
-The task also involved understanding basic PHP security practices, including input sanitization, output escaping, and common web application vulnerabilities.
+Also explored common PHP security vulnerabilities and the practices used to prevent them.
 
 ### What I changed
 
-Created a `php_basics/` directory containing the following files:
-
-- `index.php`
-  - Demonstrates PHP variables, arrays, loops, functions, and conditional statements.
-  - Uses the `$_GET` superglobal to retrieve URL parameters.
-- `form_handler.php`
-  - Processes form submissions using `$_POST`.
-  - Validates submitted name, email, and course information.
-  - Uses `$_SESSION` to store submitted information.
-  - Uses `htmlspecialchars()` to safely display user-submitted data.
-- `session_demo.php`
-  - Demonstrates PHP session handling.
-  - Implements a session-based visit counter and session reset functionality.
+- Created `php_basics/index.php` to demonstrate PHP variables, arrays, loops, functions, conditional statements, and the `$_GET` superglobal.
+- Created `php_basics/form_handler.php` to process form submissions using `$_POST`, validate submitted information, and use `$_SESSION` to store data.
+- Created `php_basics/session_demo.php` to demonstrate session handling, a visit counter, and session reset functionality.
+- Used `htmlspecialchars()` to escape output and help prevent Cross-Site Scripting (XSS).
 
 ### CIA
 
@@ -553,55 +543,47 @@ Created a `php_basics/` directory containing the following files:
 
 Help me complete the Week 3, Day 1 PHP Fundamentals task, covering PHP basics, form handling, server-side validation, superglobals, sessions, and basic XSS prevention.
 
-I also explored the top PHP security vulnerabilities beginners should understand, their potential impact, and practical mitigation techniques.
+I also explored the top PHP security vulnerabilities beginners should know, why they are dangerous, and how to mitigate them.
 
 **What it suggested**
 
-For the PHP fundamentals task, it suggested a simple project structure with separate scripts demonstrating core PHP concepts, processing form submissions, validating user input, using `$_GET`, `$_POST`, and `$_SESSION`, and escaping output to reduce XSS risks.
+For the PHP fundamentals task, it suggested separating the examples into scripts covering core PHP concepts, form processing, validation, and session handling.
 
-For PHP application security, it provided an overview of ten common vulnerabilities and their mitigations:
+For PHP security, it outlined ten common vulnerabilities and their mitigations:
 
-1. **SQL Injection:** Use prepared statements with PDO to prevent user input from altering database queries.
-2. **Cross-Site Scripting (XSS):** Escape output using `htmlspecialchars()` with appropriate encoding.
-3. **Cross-Site Request Forgery (CSRF):** Generate unique tokens for forms and verify them during submission.
+1. **SQL Injection:** Use prepared statements with PDO.
+2. **Cross-Site Scripting (XSS):** Escape output using `htmlspecialchars()`.
+3. **Cross-Site Request Forgery (CSRF):** Generate and verify CSRF tokens.
 4. **Remote Code Execution (RCE):** Avoid unsafe functions such as `eval()` and validate file paths using allowlists.
-5. **File Upload Abuse:** Validate file extensions and content, restrict upload locations, and handle uploaded files securely.
-6. **Session Hijacking and Fixation:** Regenerate session IDs after authentication and configure secure session cookies.
-7. **Insecure Direct Object References (IDOR):** Verify resource ownership and authorization on the server side.
+5. **File Upload Abuse:** Validate uploaded files and restrict permitted file types and upload locations.
+6. **Session Hijacking and Fixation:** Regenerate session IDs and configure secure session cookies.
+7. **Insecure Direct Object References (IDOR):** Verify resource ownership on the server side.
 8. **Improper Error Handling:** Disable detailed error display in production and log errors securely.
-9. **Weak Password Storage:** Use PHP's `password_hash()` and `password_verify()` functions.
-10. **Missing HTTP Security Headers:** Configure security headers such as Content Security Policy and `X-Content-Type-Options`.
+9. **Weak Password Storage:** Use `password_hash()` and `password_verify()`.
+10. **Missing HTTP Security Headers:** Configure headers such as Content Security Policy and `X-Content-Type-Options`.
 
-It also explained how security responsibilities are distributed across the front-end, PHP back-end, database, and server infrastructure.
+It also explained how security responsibilities are shared across the front-end, PHP back-end, database, and server infrastructure.
 
 **What I did with it**
 
 Used the suggested structure and implementation guidance to create the PHP fundamentals files inside the `php_basics/` directory.
 
-Reviewed the security recommendations to understand common vulnerabilities and their prevention techniques. Connected these concepts to the practical implementation, particularly input validation, output escaping, and session handling.
+Reviewed the security recommendations and related them to the practical task, particularly input validation, output escaping, and session handling.
 
 **What I learned**
 
-Learned how PHP handles server-side logic, processes form data, validates user input, and maintains information through sessions.
-
-Also understood that application security requires more than input sanitization. Prepared statements, authorization checks, secure session configuration, password hashing, safe file uploads, and proper server configuration are important for building secure applications.
+Learned that PHP application security involves more than sanitizing input. Prepared statements, CSRF protection, authorization checks, secure session configuration, password hashing, safe file uploads, error handling, and server configuration all contribute to protecting an application.
 
 ### What I learned
 
-- PHP variables, arrays, loops, and conditional statements.
-- Creating and using PHP functions.
-- Processing GET and POST requests using superglobals.
-- Managing sessions with `$_SESSION`.
+- Using PHP variables, arrays, loops, conditional statements, and functions.
+- Processing URL parameters and form submissions with `$_GET` and `$_POST`.
+- Managing session data with `$_SESSION`.
 - Performing server-side form validation.
-- Escaping output using `htmlspecialchars()` to help prevent XSS.
+- Escaping output with `htmlspecialchars()` to help prevent XSS.
 - Understanding common PHP security vulnerabilities and their mitigations.
-- The importance of prepared statements, secure authentication, authorization, and server configuration.
-- How front-end, back-end, database, and server security work together.
+- Recognising the different security responsibilities of the front-end, back-end, database, and server.
 
 ### Day 1 Reflection
 
-This task helped me understand the fundamentals of PHP and how server-side scripting works in a web application. Building separate scripts for PHP basics, form handling, and session management gave me practical exposure to backend development.
-
-Exploring common PHP security vulnerabilities also helped me understand why security must be considered throughout the development process rather than added as an afterthought.
-
-Overall, this task strengthened my understanding of PHP fundamentals, backend functionality, and secure coding practices.
+This task helped me understand how PHP handles server-side logic, form submissions, and session data. Creating separate scripts gave me practical exposure to backend fundamentals, while exploring common security vulnerabilities helped me understand why secure coding practices need to be considered throughout application development.
