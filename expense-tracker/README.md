@@ -1,44 +1,76 @@
-# Pennywise – Expense Tracker 💸
+# Pennywise – Expense Tracker
 
-A lightweight, responsive expense tracker built with **HTML, CSS, and vanilla JavaScript**. Pennywise helps users record daily expenses, monitor spending summaries, and organise transactions by category, with data saved locally in the browser.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript- F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Responsive](https://img.shields.io/badge/Design-Responsive-success)
 
-[![HTML5](https://img.shields.io/badge/HTML5-e34f26?style=flat&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+A lightweight, responsive expense-tracking application built with vanilla HTML, CSS, and JavaScript. Pennywise helps users record daily expenses, organise transactions by category, and monitor their spending through dynamically updated summaries.
 
-## Live Demo
+## Table of Contents
 
-[🔗 View Pennywise Live](https://penny-wis.netlify.app)
+- [Demo](#demo)
+- [Features](#features)
+- [Tech Stack](#tech-stack)
+- [Project Structure](#project-structure)
+- [Installation](#installation)
+- [Usage](#usage)
+- [Responsive Design](#responsive-design)
+- [Challenges and Learnings](#challenges-and-learnings)
+- [Future Enhancements](#future-enhancements)
 
-## Screenshots
+## Demo
 
-### Desktop View
-![Pennywise Desktop Screenshot](./screenshots/desktop.png)
+**Live Application:** [Open Pennywise](https://penny-wis.netlify.app)
 
-### Mobile View
-![Pennywise Mobile Screenshot](./screenshots/mobile.png)
+### Screenshots
+
+**Desktop View**
+
+![Pennywise Desktop Screenshot](screenshots/desktop.png)
+
+**Mobile View**
+
+![Pennywise Mobile Screenshot](screenshots/mobile.png)
+
+# Pennywise – Expense Tracker
+
+A responsive personal expense tracker built using HTML, CSS, and JavaScript. The application allows users to record their expenses, organise transactions by category, and monitor their spending.
 
 ## Features
 
-- **Add Expenses:** Record expenses with an amount, category, date, and description.
-- **Expense Summary:** View total spending, transaction count, and average expense.
-- **Category Filtering:** Filter transactions to view expenses from a selected category.
-- **Delete Expenses:** Remove individual transactions.
-- **Clear All:** Clear all saved transactions with a confirmation prompt.
-- **LocalStorage Persistence:** Expense records remain available after refreshing or reopening the browser.
-- **Responsive Interface:** Layout adapts to mobile and desktop screen sizes.
-- **Input Validation:** Prevents invalid or incomplete expense entries.
+- Add expenses with a name, amount, category, and date.
+- View total expenses, transaction count, and average expense.
+- Filter transactions by category.
+- Delete individual expense entries.
+- Clear all recorded expenses.
+- Persist expense data using browser localStorage.
+- Dynamically update expense summaries.
+- Responsive interface for desktop, tablet, and mobile devices.
 
 ## Tech Stack
 
 | Technology | Purpose |
 |---|---|
-| HTML5 | Page structure and semantic elements |
-| CSS3 | Styling, layout, Grid, Flexbox, and responsive media queries |
-| JavaScript (ES6+) | DOM manipulation, event handling, array methods, and application logic |
-| LocalStorage | Saving expense data in the browser |
+| HTML5 | Semantic page structure |
+| CSS3 | Styling, Flexbox, Grid, and responsive layouts |
+| JavaScript ES6+ | Application logic and interactivity |
+| DOM API | Dynamic element creation and manipulation |
+| localStorage | Persistent browser-side data storage |
 | Git & GitHub | Version control and project management |
-| Netlify | Deployment and hosting |
+| Netlify | Application deployment |
+- Delete individual expenses.
+- Clear all recorded expenses.
+- Save and restore expense data using browser localStorage.
+- Responsive layout for desktop, tablet, and mobile devices.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- DOM Manipulation
+- Browser localStorage
 
 ## Project Structure
 
@@ -55,7 +87,7 @@ expense-tracker/
 
 ## Installation
 
-Pennywise does not require any external dependencies, package installation, or build tools.
+The project uses vanilla HTML, CSS, and JavaScript and requires no additional dependencies or build tools.
 
 1. Clone the repository:
 
@@ -69,58 +101,100 @@ Pennywise does not require any external dependencies, package installation, or b
    cd cynaris-internship-sxvxgeboi/expense-tracker
    ```
 
-3. Open `index.html` in your browser.
+3. Open the project in Visual Studio Code.
 
-You can also open the project directly through VS Code using Live Server.
+4. Launch `index.html` using Live Server or open it directly in your browser.
 
 ## Usage
 
-1. Enter an expense description and amount.
-2. Select the relevant category and date.
-3. Submit the form to add the expense.
-4. View the updated spending summary and transaction list.
-5. Use the category filter to narrow down the displayed expenses.
-6. Delete individual expenses or clear all transactions when needed.
+1. Enter an expense name.
+2. Enter the expense amount.
+3. Select an expense category.
+4. Choose the transaction date.
+5. Submit the form to add the expense.
+6. Use the category filter to organise displayed transactions.
+7. Delete individual entries or clear all recorded expenses.
 
-Your expense data is stored in the browser using LocalStorage.
+Expense information is saved in browser localStorage, allowing records to remain available after refreshing the page in the same browser.
 
 ## Responsive Design
 
-Pennywise uses CSS Grid, Flexbox, and media queries to adapt its layout to different screen sizes.
+Pennywise uses CSS Grid, Flexbox, and media queries to adapt its interface to different screen sizes.
 
-The interface includes responsive adjustments for smaller screens and desktop displays.
+| Device | Layout |
+|---|---|
+| Desktop | Expanded dashboard layout |
+| Tablet | Adjusted grid and spacing |
+| Mobile | Compact, single-column layout |
 
-## Key Learning Outcomes
+The interface includes responsive breakpoints at 760px and 520px.
 
-This project provided practical experience with:
+## Challenges and Learnings
 
-- Structuring a frontend application using HTML.
-- Building responsive layouts using CSS Grid, Flexbox, and media queries.
-- Manipulating the DOM dynamically with JavaScript.
-- Handling form submissions and validating user input.
-- Using array methods such as `map()`, `filter()`, and `reduce()`.
-- Implementing event delegation for dynamically generated elements.
-- Persisting application data using `localStorage`.
-- Organising project changes using Git and GitHub.
-- Deploying a static frontend project through Netlify.
+Developing Pennywise provided practical experience with:
 
-## Challenges & Learnings
-
-- **Data Persistence:** Learned how to store and retrieve structured expense data using `JSON.stringify()`, `JSON.parse()`, and LocalStorage.
-- **Dynamic DOM Updates:** Practised creating and updating expense elements without reloading the page.
-- **Event Delegation:** Used a parent event listener to handle interactions with dynamically generated expense entries.
-- **Responsive Design:** Applied CSS media queries and flexible layouts to make the application usable across different screen sizes.
-- **Data Handling:** Used JavaScript array methods to calculate spending summaries and filter transactions.
+- Managing application data using JavaScript arrays.
+- Updating interface elements dynamically through DOM manipulation.
+- Handling form submissions and user interactions.
+- Using `filter()` and `reduce()` for transaction filtering and expense calculations.
+- Implementing persistent browser storage with `localStorage`.
+- Creating responsive layouts using CSS Grid, Flexbox, and media queries.
+- Handling invalid or unavailable stored data gracefully.
 
 ## Future Enhancements
 
-- Add expense editing functionality.
-- Introduce monthly spending charts and visual analytics.
-- Add CSV export for expense records.
-- Implement dark and light theme switching.
-- Integrate a backend API and database for synchronised data storage.
-- Explore Progressive Web App functionality for offline access and installation.
+Potential improvements for future versions include:
 
----
+- Expense editing functionality.
+- Monthly spending summaries and visual charts.
+- CSV export for expense records.
+- Dark and light theme switching.
+- Backend integration using Node.js, Express, and MongoDB.
+- Progressive Web App support for offline access.
 
-**Developed as part of the Full Stack Development Internship at Cynaris Solutions.**
+## Internship
+
+**Cynaris Solutions – Full Stack Development Internship**
+
+**Week 2, Day 5:** Mini Frontend Challenge
+
+└── README.md
+```
+
+## How to Run
+
+1. Clone the repository.
+2. Open the `expense-tracker` folder in VS Code.
+3. Open `index.html` using Live Server.
+4. Add expenses and explore the available features.
+
+## Screenshots
+
+### Desktop View
+
+![Desktop Screenshot](screenshots/desktop.png)
+
+### Mobile View
+
+![Mobile Screenshot](screenshots/mobile.png)
+
+## Live Demo
+
+[View Pennywise Expense Tracker](https://github.com/SxvxgeBoi/cynaris-internship-sxvxgeboi/tree/main/expense-tracker)
+
+## Learning Outcomes
+
+This project provided practical experience with:
+
+- Creating interactive interfaces using JavaScript.
+- Manipulating HTML elements through DOM APIs.
+- Handling form submissions and user events.
+- Using array methods such as `filter()` and `reduce()`.
+- Persisting application data using localStorage.
+- Designing responsive layouts with CSS Grid and media queries.
+
+## Internship
+
+Cynaris Solutions – Full Stack Development Internship
+
+Week 2, Day 5: Mini Frontend Challenge

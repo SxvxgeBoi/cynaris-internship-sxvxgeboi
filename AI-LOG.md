@@ -456,3 +456,64 @@ Used the explanation to understand event bubbling and how a parent element can h
 
 ### Day 4 Reflection
 Built an interactive To-Do List application and gained practical experience with DOM manipulation, event delegation, and browser storage. The exercise helped connect JavaScript concepts with real-world interactive UI development.
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Week 2, Day 5: Mini Frontend Challenge – README Enhancement
+
+**Date:** December 28, 2026
+
+### What I worked on
+
+Improved the documentation for Pennywise, a responsive expense-tracking application developed as part of the Week 2 Day 5 Mini Frontend Challenge.
+
+### What I changed
+
+- Expanded the README with a project overview and feature descriptions.
+- Added technology badges and a table of contents.
+- Included installation and usage instructions.
+- Documented the project structure and technology stack.
+- Added desktop and mobile screenshots.
+- Documented the responsive design and CSS breakpoints.
+- Added challenges, learning outcomes, and potential future enhancements.
+- Updated the live demo section to reference the Netlify deployment.
+
+### CIA
+
+**What I asked**
+
+Reviewed my Expense Tracker README and requested suggestions to improve its structure, presentation, technical documentation, and overall quality for internship reviewers and recruiters.
+
+**What it suggested**
+
+The review recommended:
+- Adding project and technology badges.
+- Including a clear project introduction and problem statement.
+- Organising documentation with a table of contents.
+- Providing live demo links and screenshots.
+- Documenting features, technologies, installation, and usage.
+- Explaining responsive design and breakpoints.
+- Including challenges, learning outcomes, and future enhancements.
+
+**What I did with it**
+
+Used the recommendations to restructure and improve the Pennywise README. Updated the documentation to reflect the application's actual functionality, included desktop and mobile screenshots, and added information about the technology stack, responsive implementation, and possible future improvements.
+
+**What I learned**
+
+I learned that good project documentation is important for communicating technical work. A well-structured README helps developers and reviewers understand a project's purpose, functionality, technologies, and implementation without having to inspect every source file.
+
+### What I learned
+
+- Writing clear and structured technical documentation.
+- Using Markdown headings, tables, badges, and image references.
+- Documenting project setup and usage instructions.
+- Presenting responsive design decisions and implementation details.
+- Distinguishing between implemented features and potential future enhancements.
+- Preparing a frontend project for public presentation and deployment.
+
+### Day 5 Reflection
+
+Building Pennywise helped me apply HTML, CSS, JavaScript, DOM manipulation, and localStorage concepts in a practical project. Improving its README also taught me how to present a project professionally, document its functionality, and make it easier for others to understand and run.
+
+The challenge provided practical experience in frontend development, responsive design, documentation, and deployment preparation.
